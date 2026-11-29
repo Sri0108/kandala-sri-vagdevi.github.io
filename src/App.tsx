@@ -225,7 +225,7 @@ function App() {
               </div>
               <div className="hero-actions">
                 <a className="button button-primary" href="#projects">View Projects <ArrowRight size={17} /></a>
-                <a className="button button-secondary" href="/Kandala-Sri-Vagdevi-Resume.html" download>
+                <a className="button button-secondary" href={`${import.meta.env.BASE_URL}Kandala-Sri-Vagdevi-Resume.html`} download>
                   <Download size={17} /> Download Resume
                 </a>
                 <a className="text-link" href="#contact">Contact Me</a>
